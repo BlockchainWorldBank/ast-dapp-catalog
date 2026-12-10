@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 7,
   "categories": [
     {
       "id": "ai",
@@ -671,9 +671,11 @@
       },
       "layout": "list",
       "appIds": [
+        "dmast",
         "hyperliquid",
-        "uniswap",
+        "aster",
         "pancakeswap",
+        "uniswap",
         "gmx",
         "curve",
         "aave"
